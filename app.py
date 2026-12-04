@@ -360,7 +360,7 @@ def 상담(질문, 기록, 파일=None):
 
 
 # ───────────────────────── 화면 ─────────────────────────
-with gr.Blocks(title=앱_제목) as 앱:
+with gr.Blocks(title=앱_제목, theme=gr.themes.Soft()) as 앱:
     gr.Markdown(f"# {앱_제목}\n가상 자료 전용 실습 도구입니다. **실제 개인 금융 자료를 올리지 않습니다.**")
     with gr.Tab("월간 리포트"):
         리포트파일 = gr.File(label="카드 내역 엑셀 (예: 카드내역_2025_11.xlsx)")
